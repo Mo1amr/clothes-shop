@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoMo Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Start Header -->
+    <Header>
+        <h1>MoMo Store</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">المنتجات</a>
+             <a href="cart.html" class="cart-link">
+                🛒
+              <span id="cart-count">0</span>
+             </a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </Header>
+    <!-- End Header -->
+     <!-- Start Section Products -->
+    <section class="products">
+        <h2>منتجاتنا المميزة</h2>
+     <div class="product-grid">
+     <div class="product">
+        <img src="img/men-clothes-set.jpg" alt="طقم كامل شورت, وتيشرت, وجذمة جلد, وحذام">
+        <h4>طقم كامل شورت, وتيشرت, وجذمة جلد, وحذام</h4>
+        <p>900 جنيه</p>
+        <button onclick="addToCart(' طقم كامل شورت, وتيشرت, وجذمة جلد, وحذام', 900)">أضف للسلة</button>
+    </div>
+    <div class="product">
+        <img src="img/overhead-view-womans-casual-outfits.jpg" alt="طقم شتوي جاكيت , وقميص , وبنطلون , وكوتشي , وقبعة">
+           <h4> طقم شتوي جاكيت , وقميص , وبنطلون , وكوتشي , وقبعة </h4>
+           <p>1000 جنيه</p>
+            <button onclick="addToCart('  طقم شتوي جاكيت , وقميص , وبنطلون , وكوتشي , وقبعة ', 1000)">أضف للسلة</button>
+    </div>
+    <div class="product">
+        <img src="img/pexels-adhen-wijaya-kusuma-229756871-12820465.jpg" alt="تيشيرت كاجوال">
+        <h4>تيشيرت كاجوال</h4>
+        <p>350 جنيه</p>
+        <button onclick="addToCart(' تيشيرت كاجوال', 350)">أضف للسلة</button>
+      </div>
+    <div class="product">
+        <img src="img/pexels-joe01-11021985.jpg" alt="تيشيرت كاجوال">
+        <h4>تيشيرت كاجوال</h4>
+        <p>350 جنيه</p>
+      <button onclick="addToCart(' تيشيرت كاجوال', 350)">أضف للسلة</button>
+      </div>
+    <div class="product">
+        <img src="img/pexels-joshua-roberts-212557837-12922525.jpg" alt="تيشيرت كاجوال">
+        <h4>تيشيرت كاجوال</h4>
+        <p>350 جنيه</p>
+      <button onclick="addToCart(' تيشيرت كاجوال', 350)">أضف للسلة</button>
+      </div>
+    </div>
+      </section>
+     <!-- End Section Products -->
+      <!-- STart Footer -->
+<footer>
+  <div class="footer-container">
+    <!-- البراند -->
+    <div class="footer-brand">
+      <h2>MoMo Store</h2>
+      <p>أفضل مكان لشراء الملابس أونلاين</p>
+    </div>
+
+    <!-- الروابط السريعة -->
+    <div class="footer-links">
+      <h3>روابط سريعة</h3>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="products.html">المنتجات</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </div>
+
+    <!-- السوشيال -->
+    <div class="footer-social">
+      <h3>تابعنا</h3>
+      <a href="#" aria-label="Facebook">
+        <!-- Facebook -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="#3b5998" viewBox="0 0 24 24"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.325v21.351C0 23.403.597 24 1.325 24h11.494v-9.294H9.692v-3.622h3.127V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.464.099 2.797.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.312h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.676V1.325C24 .597 23.403 0 22.675 0z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <!-- Instagram -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="#e1306c" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.056 1.97.246 2.428.415a4.92 4.92 0 0 1 1.757 1.145 4.92 4.92 0 0 1 1.145 1.757c.169.458.359 1.258.415 2.428.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.056 1.17-.246 1.97-.415 2.428a4.92 4.92 0 0 1-1.145 1.757 4.92 4.92 0 0 1-1.757 1.145c-.458.169-1.258.359-2.428.415-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.056-1.97-.246-2.428-.415a4.92 4.92 0 0 1-1.757-1.145 4.92 4.92 0 0 1-1.145-1.757c-.169-.458-.359-1.258-.415-2.428C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.056-1.17.246-1.97.415-2.428a4.92 4.92 0 0 1 1.145-1.757A4.92 4.92 0 0 1 5.55 1.748c.458-.169 1.258-.359 2.428-.415C9.244 1.275 9.624 1.263 12 1.263zM12 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm6.406-1.188a1.44 1.44 0 1 0 .002 2.88 1.44 1.44 0 0 0-.002-2.88z"/></svg>
+      </a>
+      <a href="#" aria-label="TikTok">
+        <!-- TikTok -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="#fff" viewBox="0 0 24 24">
+          <path d="M16.625 1.5c.297 2.01 1.727 3.677 3.593 4.25v2.05c-1.344-.03-2.667-.406-3.844-1.094v7.906c0 3.906-3.188 7.094-7.094 7.094A7.098 7.098 0 0 1 2.188 14.5c0-3.906 3.188-7.094 7.094-7.094.344 0 .688.03 1.02.083v3.063a3.75 3.75 0 0 0-1.02-.145c-2.266 0-4.125 1.86-4.125 4.126 0 2.265 1.86 4.125 4.125 4.125 2.266 0 4.126-1.86 4.126-4.125V1.5h3.217z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 ClothingStore. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+      <!-- End Footer -->
+     <!-- Start Script -->
+     <script>
+             function updateCartCount() {
+               let cart = JSON.parse(localStorage.getItem("cart")) || [];
+               document.getElementById("cart-count").innerText = cart.length;
+              }
+            updateCartCount();
+    </script>
+    <!-- End Script -->
+<script>
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  function updateCartCount() {
+    const cartCount = document.getElementById("cart-count");
+    if (cart.length === 0) {
+      cartCount.style.display = "none"; // يخفي الدائرة
+    } else {
+      cartCount.style.display = "inline-block"; // يظهرها
+      cartCount.innerText = cart.length;
+    }
+  }
+
+  function addToCart(name, price) {
+    cart.push({ name: name, price: price });
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert("تمت إضافة " + name + " إلى السلة ✅");
+  }
+
+  updateCartCount();
+</script>
+
+</body>
+</html>
